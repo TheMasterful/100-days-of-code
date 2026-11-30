@@ -185,3 +185,9 @@ https://gist.github.com/TheMasterful/0d0f359da6a67bc6f49a59bd30463993
 Continued to work on the price predictor (starting to work getting the predictions) and the Space Titanic competition.
 
 https://gist.github.com/TheMasterful/636fe839ed4711cc7e3b10f5fa02cedf
+
+### Day 31 (11/28)
+
+Continued to work on the price predictor. Started the DatePickerUI project.
+
+https://gist.github.com/TheMasterful/a6e001641d0c1cdb9a6dcf6b9831a03b

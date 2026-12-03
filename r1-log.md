@@ -197,3 +197,9 @@ https://gist.github.com/TheMasterful/a6e001641d0c1cdb9a6dcf6b9831a03b
 Continued to work on the Spaceship Titanic competition.
 
 https://gist.github.com/TheMasterful/728175ce410d6cd9233c7cd514feaf7d
+
+### Day 33 (12/1)
+
+Continued to work on the Spaceship Titanic competition. Fixed the bug, but now had to fix another one. Like yesterday, spent most of the time trying to debug.
+
+https://gist.github.com/TheMasterful/663fdc3d9a1b00effb9d5546972a134b

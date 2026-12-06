@@ -209,3 +209,9 @@ https://gist.github.com/TheMasterful/663fdc3d9a1b00effb9d5546972a134b
 Continued to work on the Spaceship Titanic competition. Spent most of the time debugging due to testing new models.
 
 https://gist.github.com/TheMasterful/7c69570f5c08587a6ae9277721688ef0
+
+### Day 35 (12/5)
+
+Worked on the price predictor.
+
+https://gist.github.com/TheMasterful/46e50019c51618e896459a1bb4f99f71

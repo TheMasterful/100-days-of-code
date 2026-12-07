@@ -215,3 +215,11 @@ https://gist.github.com/TheMasterful/7c69570f5c08587a6ae9277721688ef0
 Worked on the price predictor.
 
 https://gist.github.com/TheMasterful/46e50019c51618e896459a1bb4f99f71
+
+### Day 36 (12/6)
+
+Worked on the price predictor, specifically trying to create the values (in this case, energy values) for the model to predict. Also worked on the Sleep Tight app in SwiftUI, specifically trying to implement SwiftData.
+
+https://gist.github.com/TheMasterful/0c1fffd451ab439cb57a455a7057897b
+
+

@@ -222,4 +222,8 @@ Worked on the price predictor, specifically trying to create the values (in this
 
 https://gist.github.com/TheMasterful/0c1fffd451ab439cb57a455a7057897b
 
+### Day 37 (12/8)
 
+Worked on the DatePickerUI. Finished the basic calendar. Project is almost finished but requires a few tweaks.
+
+https://gist.github.com/TheMasterful/a7d5403f8127890d5ba1f81a54511105

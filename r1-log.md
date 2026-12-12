@@ -222,8 +222,20 @@ Worked on the price predictor, specifically trying to create the values (in this
 
 https://gist.github.com/TheMasterful/0c1fffd451ab439cb57a455a7057897b
 
-### Day 37 (12/8)
+### Day 37 (12/7)
 
 Worked on the DatePickerUI. Finished the basic calendar. Project is almost finished but requires a few tweaks.
 
 https://gist.github.com/TheMasterful/a7d5403f8127890d5ba1f81a54511105
+
+### Day 38 (12/9)
+
+Continued to work on the Spaceship Titanic competition. Decided to select the SVC model due to its better overall score.
+
+https://gist.github.com/TheMasterful/ddad7b9d5ab416e09dcbc0a4bca0dbb6
+
+### Day 39 (12/11)
+
+Continued to work on the Unit Converter project. Fixed the code that converts the temperature. Starting to stylize the webpages.
+
+https://gist.github.com/TheMasterful/bb29d36d2b877aa2a78887d4646c5850

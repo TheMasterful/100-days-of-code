@@ -239,3 +239,9 @@ https://gist.github.com/TheMasterful/ddad7b9d5ab416e09dcbc0a4bca0dbb6
 Continued to work on the Unit Converter project. Fixed the code that converts the temperature. Starting to stylize the webpages.
 
 https://gist.github.com/TheMasterful/bb29d36d2b877aa2a78887d4646c5850
+
+### Day 40 (12/12)
+
+Worked on the price predictor. Mainly did some data cleaning due to differently named yet same units. Finished data cleaning for energy units, and just got started on cleaning animal produce units.
+
+https://gist.github.com/TheMasterful/975fa8c25ba12225e072db829777139c

@@ -251,3 +251,9 @@ https://gist.github.com/TheMasterful/975fa8c25ba12225e072db829777139c
 Worked on the Unit Converter Project. Managed to get the base.css to connect to the other webpages
 
 https://gist.github.com/TheMasterful/75b40e28b8bfb0c57ccdb7e815c014bd
+
+### Day 42 (12/16)
+
+Worked on the minesweeper project. Added the board and square images. Blitted the board onto the window.
+
+https://gist.github.com/TheMasterful/43d8cc348789620e4f3853ae99f06c99

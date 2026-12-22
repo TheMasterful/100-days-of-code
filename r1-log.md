@@ -269,3 +269,9 @@ https://gist.github.com/TheMasterful/29107a9415467a00ef664dba138fdc59
 Worked on the SwiftUI app (finally got the SwiftData to work) as well as a little bit on the minesweeper project (using pygame; focused on adding the images).
 
 https://gist.github.com/TheMasterful/b44fb36ef097ae1983dd26afe81a4ab2
+
+### Day 45 (12/21)
+
+Continued to work on the SwiftUI app as well as the minesweeper project.
+
+https://gist.github.com/TheMasterful/373cbe712f7a4df0da03f47470871c7a

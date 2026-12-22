@@ -263,3 +263,9 @@ https://gist.github.com/TheMasterful/43d8cc348789620e4f3853ae99f06c99
 Continued to work on the Unit Converter Project. Added individual css to each webpage. Focusing on adding css to the html that appears after clicking convert
 
 https://gist.github.com/TheMasterful/29107a9415467a00ef664dba138fdc59
+
+### Day 44 (12/20)
+
+Worked on the SwiftUI app (finally got the SwiftData to work) as well as a little bit on the minesweeper project (using pygame; focused on adding the images).
+
+https://gist.github.com/TheMasterful/b44fb36ef097ae1983dd26afe81a4ab2

@@ -275,3 +275,11 @@ https://gist.github.com/TheMasterful/b44fb36ef097ae1983dd26afe81a4ab2
 Continued to work on the SwiftUI app as well as the minesweeper project.
 
 https://gist.github.com/TheMasterful/373cbe712f7a4df0da03f47470871c7a
+
+### Day 46 (12/23)
+
+Finished the DatePickerUI and worked on the CSS for the Unit Converter output. Might start to bring down the number of projects from 6 at a time to 4.
+
+https://gist.github.com/TheMasterful/c2d075bac27041d1bb5e97130ca93ccd
+
+

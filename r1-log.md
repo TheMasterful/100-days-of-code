@@ -282,4 +282,8 @@ Finished the DatePickerUI and worked on the CSS for the Unit Converter output. M
 
 https://gist.github.com/TheMasterful/c2d075bac27041d1bb5e97130ca93ccd
 
+### Day 47 (12/24)
 
+Worked on unit converter and spent a significant amount of time on minesweeper.
+
+https://gist.github.com/TheMasterful/84254d6f2509f3566791dbc75154c1bd
